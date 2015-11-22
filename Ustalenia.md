@@ -35,17 +35,20 @@ Pasy wystają kilkadziesiąt cm poza namiot, tak by można je było naciągać.
 
 
 ## Wymiary
+1358 +4+4
+13
 
-- Długość kalenicy na wysokości barierki (zakładamy, że przy topach masztów będzie taka sama):
-- Szerokość podstawy podłogi:
-- Szerokość x długość półki od str. domu:
-- Szerokość x długość półki od str. tuj:
+- Długość kalenicy stalówki na wysokości barierki (zakładamy, że przy topach masztów będzie taka sama): 13 70,5
+- Długość kalenicy namiotu zakładanej: 13 70,5 - 30 - 30 = 13 10
+- Szerokość podstawy podłogi: 4 27
+- Szerokość x długość półki od str. domu: 6 21(brakuje 4cm) x 153,5 (od barierki do kątownika na którym jest copping
+- Szerokość x długość półki od str. tuj: ??
 - Linia łącząca krawęź coppingu z łączeniem podłoga-łuk:
-  - od strony tarasu:
-  - od strony kompostu
-  - od strony działki
-  - od strony narożnika
-- wysokość podwyższenia (od coppingu do coppingu)
+  - od strony tarasu: 5 06
+  - od strony kompostu: ????
+  - od strony działki: 5 01,5
+  - od strony narożnika: 5 31
+- wysokość podwyższenia (od coppingu do coppingu) 37cm
 
 ### Inne
 Po zszyciu trapezów, nawet jeszcze bez lamówki i z niedoszytą do końca taśmą, rozstawimy go próbnie na gotowej do tego czasu konstrukcji.
