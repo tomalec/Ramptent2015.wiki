@@ -34,6 +34,18 @@ Pasy wystają kilkadziesiąt cm poza namiot, tak by można je było naciągać.
 5. Równolegle do kalenicy w odległości (**do zmierzenia** linia łącząca topy długiego i krótkiego masztu) cm naszywamy kolejną parę pasów z trójkątami. Przez nie poprowadzimy linę miękką pomiędzy topami masztów krótkich, w celu podniesienia dachu dwuspadowego.
 
 
+## Wymiary
+
+- Długość kalenicy na wysokości barierki (zakładamy, że przy topach masztów będzie taka sama):
+- Szerokość podstawy podłogi:
+- Szerokość x długość półki od str. domu:
+- Szerokość x długość półki od str. tuj:
+- Linia łącząca krawęź coppingu z łączeniem podłoga-łuk:
+  - od strony tarasu:
+  - od strony kompostu
+  - od strony działki
+  - od strony narożnika
+- wysokość podwyższenia (od coppingu do coppingu)
 
 ### Inne
 Po zszyciu trapezów, nawet jeszcze bez lamówki i z niedoszytą do końca taśmą, rozstawimy go próbnie na gotowej do tego czasu konstrukcji.
